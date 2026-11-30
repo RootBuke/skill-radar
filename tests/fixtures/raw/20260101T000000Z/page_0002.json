@@ -1,0 +1,47 @@
+{
+  "data": [
+    {
+      "slug": "data-engineer-m-w-d-hamburg-100001",
+      "company_name": "Nordlicht Analytics GmbH",
+      "title": "Data Engineer (m/w/d)",
+      "description": "<p>Du baust Datenpipelines mit <strong>Python</strong>, SQL und dbt. Orchestrierung mit Airflow, Deployment mit Docker auf AWS. Gute Deutschkenntnisse erforderlich.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/data-engineer-m-w-d-hamburg-100001",
+      "tags": [
+        "IT and Software Development"
+      ],
+      "job_types": [
+        "Vollzeit",
+        "berufserfahren"
+      ],
+      "location": "Hamburg",
+      "created_at": 1795302034
+    },
+    {
+      "slug": "data-scientist-nlp-hamburg-100013",
+      "company_name": "Sprachwerk AI",
+      "title": "Data Scientist NLP (m/w/d)",
+      "description": "<p>Python, PyTorch, Large Language Models und Machine Learning. Docker-Kenntnisse willkommen.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/data-scientist-nlp-hamburg-100013",
+      "tags": [
+        "Data Science"
+      ],
+      "job_types": [
+        "Vollzeit"
+      ],
+      "location": "Hamburg",
+      "created_at": 1794265234
+    }
+  ],
+  "links": {
+    "first": "https://www.arbeitnow.com/api/job-board-api?page=1",
+    "last": null,
+    "prev": null,
+    "next": null
+  },
+  "meta": {
+    "current_page": 2,
+    "per_page": 300
+  }
+}

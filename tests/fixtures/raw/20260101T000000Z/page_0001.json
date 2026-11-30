@@ -1,0 +1,208 @@
+{
+  "data": [
+    {
+      "slug": "data-engineer-m-w-d-hamburg-100001",
+      "company_name": "Nordlicht Analytics GmbH",
+      "title": "Data Engineer (m/w/d)",
+      "description": "<p>Du baust Datenpipelines mit <strong>Python</strong>, SQL und dbt. Orchestrierung mit Airflow, Deployment mit Docker auf AWS. Gute Deutschkenntnisse erforderlich.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/data-engineer-m-w-d-hamburg-100001",
+      "tags": [
+        "IT and Software Development"
+      ],
+      "job_types": [
+        "Vollzeit",
+        "berufserfahren"
+      ],
+      "location": "Hamburg",
+      "created_at": 1795302034
+    },
+    {
+      "slug": "praktikum-data-analytics-m-w-d-hamburg-100002",
+      "company_name": "Hafen Retail AG",
+      "title": "Praktikum Data Analytics (m/w/d)",
+      "description": "<p>Unterst&uuml;tze unser BI-Team bei Dashboards in <b>Power BI</b>, Auswertungen in Excel und SQL-Abfragen.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/praktikum-data-analytics-m-w-d-hamburg-100002",
+      "tags": [
+        "Data Science"
+      ],
+      "job_types": [
+        "Praktikum",
+        "internship"
+      ],
+      "location": "Hamburg",
+      "created_at": 1795215634
+    },
+    {
+      "slug": "werkstudent-software-developer-python-remote-100003",
+      "company_name": "CloudNine Software",
+      "title": "Werkstudent Software Developer (Python)",
+      "description": "<p>Backend with Python, Django and PostgreSQL. Git, Docker and CI/CD are part of daily work. English is our team language.</p>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/werkstudent-software-developer-python-remote-100003",
+      "tags": [
+        "Software Development"
+      ],
+      "job_types": [
+        "Werkstudent",
+        "working student"
+      ],
+      "location": "Remote",
+      "created_at": 1795129234
+    },
+    {
+      "slug": "junior-backend-developer-java-berlin-100004",
+      "company_name": "Spree Systems",
+      "title": "Junior Backend Developer (Java)",
+      "description": "<p>Java, Kubernetes, PostgreSQL and REST APIs. Wir suchen Berufseinsteiger:innen mit Teamgeist.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/junior-backend-developer-java-berlin-100004",
+      "tags": [
+        "Software Development"
+      ],
+      "job_types": [
+        "Vollzeit",
+        "berufseinsteiger"
+      ],
+      "location": "Berlin",
+      "created_at": 1795042834
+    },
+    {
+      "slug": "machine-learning-engineer-remote-100005",
+      "company_name": "Tensor Works",
+      "title": "Machine Learning Engineer",
+      "description": "<p>You train models with PyTorch and Python, deploy on Kubernetes and GCP. No German required.</p>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/machine-learning-engineer-remote-100005",
+      "tags": [
+        "Data Science"
+      ],
+      "job_types": [
+        "Vollzeit"
+      ],
+      "location": "Remote",
+      "created_at": 1794956434
+    },
+    {
+      "slug": "senior-devops-engineer-munich-100006",
+      "company_name": "Isar Cloud GmbH",
+      "title": "Senior DevOps Engineer (m/w/d)",
+      "description": "<p>Terraform, Kubernetes, AWS, Linux und CI/CD. Mehrjahrige Erfahrung. Verhandlungssicheres Deutsch.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/senior-devops-engineer-munich-100006",
+      "tags": [
+        "IT and Software Development"
+      ],
+      "job_types": [
+        "Vollzeit",
+        "berufserfahren"
+      ],
+      "location": "Munich",
+      "created_at": 1794870034
+    },
+    {
+      "slug": "marketing-manager-m-w-d-hamburg-100007",
+      "company_name": "Alster Fashion GmbH",
+      "title": "Marketing Manager (m/w/d)",
+      "description": "<p>Du verantwortest unsere Kampagnen und Social Media.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/marketing-manager-m-w-d-hamburg-100007",
+      "tags": [
+        "Marketing"
+      ],
+      "job_types": [
+        "Vollzeit"
+      ],
+      "location": "Hamburg",
+      "created_at": 1794783634
+    },
+    {
+      "slug": "buchhalter-m-w-d-bremen-100008",
+      "company_name": "Weser Handel KG",
+      "title": "Buchhalter (m/w/d)",
+      "description": "<p>Kenntnisse in DATEV und Excel.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/buchhalter-m-w-d-bremen-100008",
+      "tags": [
+        "Accounting"
+      ],
+      "job_types": [
+        "Teilzeit"
+      ],
+      "location": "Bremen",
+      "created_at": 1794697234
+    },
+    {
+      "slug": "bi-analyst-intern-hamburg-100009",
+      "company_name": "Elbe Logistics",
+      "title": "BI Analyst Intern",
+      "description": "<p>Tableau dashboards, SQL and Python for our logistics KPIs. Basic German helps.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/bi-analyst-intern-hamburg-100009",
+      "tags": [
+        "Data Science"
+      ],
+      "job_types": [
+        "Internship"
+      ],
+      "location": "Hamburg",
+      "created_at": 1794610834
+    },
+    {
+      "slug": "it-support-specialist-hannover-100010",
+      "company_name": "Leine IT Services",
+      "title": "IT-Support Specialist (m/w/d)",
+      "description": "<p>Windows, Linux und PowerShell. Du betreust unsere Nutzer im First-Level-Support.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/it-support-specialist-hannover-100010",
+      "tags": [
+        "Helpdesk"
+      ],
+      "job_types": [
+        "Vollzeit"
+      ],
+      "location": "Hannover",
+      "created_at": 1794524434
+    },
+    {
+      "slug": "full-stack-developer-react-remote-100011",
+      "company_name": "Pixel Mill",
+      "title": "Full Stack Developer (React/TypeScript)",
+      "description": "<p>React, TypeScript, Node.js and Docker. Fully remote within the EU.</p>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/full-stack-developer-react-remote-100011",
+      "tags": [
+        "Software Development"
+      ],
+      "job_types": [
+        "Vollzeit"
+      ],
+      "location": "Remote",
+      "created_at": 1794438034
+    },
+    {
+      "slug": "datenanalyst-praktikum-kiel-100012",
+      "company_name": "F&ouml;rde Energie",
+      "title": "Datenanalyst Praktikum (m/w/d)",
+      "description": "<p>Kenntnisse in SQL&nbsp;&amp;&nbsp;Python von Vorteil.<br>Du arbeitest mit Excel.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/example/datenanalyst-praktikum-kiel-100012",
+      "job_types": [
+        "Praktikum"
+      ],
+      "location": "Kiel",
+      "created_at": 1794351634
+    }
+  ],
+  "links": {
+    "first": "https://www.arbeitnow.com/api/job-board-api?page=1",
+    "last": null,
+    "prev": null,
+    "next": "https://www.arbeitnow.com/api/job-board-api?page=2"
+  },
+  "meta": {
+    "current_page": 1,
+    "per_page": 300
+  }
+}
