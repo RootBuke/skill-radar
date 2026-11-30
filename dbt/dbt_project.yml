@@ -1,0 +1,23 @@
+name: skill_radar
+version: "0.1.0"
+config-version: 2
+profile: skill_radar
+
+vars:
+  tech_role_regex: '\y(data|daten\w*|software\w*|entwickl\w*|developer\w*|engineer\w*|devops|cloud|analyst\w*|analytics|machine learning|ki|ai|bi|etl|python|sql|backend|frontend|full-?stack|it|it-\w+|informatik\w*)\y'
+  student_role_regex: '\y(praktik\w*|intern|internship|werkstudent\w*|working student|abschlussarbeit|thesis)\y'
+  junior_role_regex: '\y(junior|trainee|berufseinsteiger\w*|entry[- ]level|absolvent\w*|graduate)\y'
+
+models:
+  skill_radar:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  skill_radar:
+    marts:
+      +schema: marts

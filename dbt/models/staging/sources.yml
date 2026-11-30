@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: arbeitnow_jobs
+        description: Postings exactly as the API returned them, one row per slug.
+        loaded_at_field: last_seen_at
+        config:
+          freshness:
+            warn_after: {count: 36, period: hour}
+            error_after: {count: 14, period: day}
+        columns:
+          - name: slug
+            data_tests:
+              - unique
+              - not_null
+
+  - name: enriched
+    schema: enriched
+    tables:
+      - name: job_enrichment
+        description: Skills and labels per posting. Written by Python (LLM or rules), not by dbt.

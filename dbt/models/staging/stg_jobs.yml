@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_jobs
+    description: One row per job posting, typed, with HTML removed from the description.
+    columns:
+      - name: slug
+        description: Unique posting id from the source.
+        data_tests:
+          - unique
+          - not_null
+      - name: title
+        data_tests:
+          - not_null
+      - name: posted_at
+        data_tests:
+          - not_null
+      - name: level_rule
+        description: Level guessed from the title and job types by regex (student, junior, other).
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["student", "junior", "other"]
