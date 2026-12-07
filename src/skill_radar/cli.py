@@ -26,7 +26,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("enrich", help="extract skills and labels")
     p.add_argument("--limit", type=int, default=50)
-    p.add_argument("--method", choices=["llm", "rules"], default="llm")
+    p.add_argument("--method", choices=["llm", "rules", "hybrid"], default="hybrid")
 
     p = sub.add_parser("transform", help="run dbt for a selection (staging or marts)")
     p.add_argument("--select", default="staging marts")
@@ -34,7 +34,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("run", help="the whole pipeline, in order")
     p.add_argument("--max-pages", type=int, default=3)
     p.add_argument("--limit", type=int, default=50)
-    p.add_argument("--method", choices=["llm", "rules"], default="llm")
+    p.add_argument("--method", choices=["llm", "rules", "hybrid"], default="hybrid")
     return parser
 
 

@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field, ValidationError, field_validator
 
 from skill_radar import config
 from skill_radar.db import connect, init_db
+from skill_radar.labels import confirm_german, seniority_from_title
 from skill_radar.skills import extract_skills
 
 log = logging.getLogger(__name__)
@@ -89,10 +90,10 @@ UPSERT = """
 """
 
 
-def enrich(limit: int | None = 50, method: str = "llm") -> dict[str, int]:
+def enrich(limit: int | None = 50, method: str = "hybrid") -> dict[str, int]:
     model = config.OLLAMA_MODEL
     client = None
-    if method == "llm":
+    if method in ("llm", "hybrid"):
         client = ollama.Client(host=config.OLLAMA_HOST, timeout=120)
         _check_ollama(client, model)
 
@@ -103,7 +104,17 @@ def enrich(limit: int | None = 50, method: str = "llm") -> dict[str, int]:
         log.info("%d postings to enrich with method=%s", len(todo), method)
         for slug, title, text in todo:
             try:
-                if client is not None:
+                if method == "hybrid":
+                    result = enrich_with_llm(client, model, title, text)
+                    row = (
+                        slug,
+                        extract_skills(f"{title}\n{text}"),
+                        result.role_family,
+                        seniority_from_title(title),
+                        confirm_german(result.german_required, text),
+                        f"hybrid:{model}",
+                    )
+                elif client is not None:
                     result = enrich_with_llm(client, model, title, text)
                     row = (
                         slug,
