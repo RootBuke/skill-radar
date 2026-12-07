@@ -1,31 +1,31 @@
 slug,skills
-senior-ai-architect-consultant-munich-385979,""
-full-stack-software-engineer-berlin-85810,""
-senior-microsoft-xdr-identity-security-engineer-odijk-73473,""
-business-ai-architect-schweiz-467333,""
-system-architect-eindhoven-126709,""
-software-engineer-java-freelance-paris-441456,""
-forward-deployed-engineer-zurich-391423,""
-managing-consultant-data-en-analytics-utrecht-111157,""
-principal-solution-engineer-paris-434697,""
-forward-deployed-engineer-software-engineer-united-kingdom-london-2879,""
-staff-software-engineer-revenue-intelligence-295603,""
-director-of-engineering-kyx-449520,""
-analytics-future-leaders-graduate-program-paris-paris-485925,""
-deputy-manager-defense-and-automotive-products-braunschweig-229308,""
-projektleiter-gebaudeautomation-msr-engineering-w-m-80-100-zurich-193859,""
-senior-marketer-ai-expert-remote-emea-switzerland-436216,""
-consultant-senior-consultant-data-ai-strategy-governance-london-352819,""
-product-frontend-engineer-zurich-295369,""
-vo2-force-business-analyst-senior-salesforce-financial-services-cloud-paris-france-470058,""
-vo2-force-consultant-crm-salesforce-marketing-cloud-data-paris-france-241615,""
-senior-data-engineer-munich-325532,""
-engineering-manager-fraud-prevention-amsterdam-238153,""
-senior-decision-scientist-trust-safety-amsterdam-249952,""
-senior-business-analyst-data-process-transformation-bern-221671,""
-analytics-engineer-amsterdam-343474,""
-senior-site-reliability-engineer-platform-squad-paris-156058,""
-junior-consultant-softwareentwicklung-java-spring-bonn-388821,""
-senior-analytics-engineer-finance-london-133482,""
-senior-frontend-developer-bonn-368911,""
-software-engineer-dynamics-toulouse-occitanie-477264,""
+senior-ai-architect-consultant-munich-385979,llm; rag; mlops; vector databases; langgraph; pydanticai; mastra; openai agents sdk; langchain; deep agents; langsmith; langfuse; typescript; semantic kernel; microsoft agent framework; azure ai foundry
+full-stack-software-engineer-berlin-85810,python; javascript; postgresql; github; odoo
+senior-microsoft-xdr-identity-security-engineer-odijk-73473,microsoft defender xdr; microsoft sentinel; microsoft entra id; conditional access; privileged identity management; rbac; microsoft intune; zero trust; microsoft purview; dlp
+business-ai-architect-schweiz-467333,llm; rag; embeddings; vector search; machine learning; python; javascript; langchain; langgraph; model context protocol; sap; sap btp; sap business ai; sap ai core; sap generative ai hub; joule; joule studio; sap business data cloud; sap s/4hana
+system-architect-eindhoven-126709,
+software-engineer-java-freelance-paris-441456,java; spring boot; kafka; react; redux; postgresql; elasticsearch; go; docker; kubernetes; aws; gcp; rest api; claude code; codex; cursor
+forward-deployed-engineer-zurich-391423,typescript; python
+managing-consultant-data-en-analytics-utrecht-111157,power bi
+principal-solution-engineer-paris-434697,rest api; javascript; freemarker; html; css
+forward-deployed-engineer-software-engineer-united-kingdom-london-2879,python
+staff-software-engineer-revenue-intelligence-295603,.net; c#; python; postgresql; redshift; kafka; debezium; airflow; grpc; aws; eks; s3; sqs; terraform; helm; argo cd; datadog; kubernetes; ci/cd
+director-of-engineering-kyx-449520,machine learning
+analytics-future-leaders-graduate-program-paris-paris-485925,python; sql; excel; powerpoint
+deputy-manager-defense-and-automotive-products-braunschweig-229308,c; c++; linux; ros2; ci/cd
+projektleiter-gebaudeautomation-msr-engineering-w-m-80-100-zurich-193859,
+senior-marketer-ai-expert-remote-emea-switzerland-436216,hubspot; salesforce; google analytics
+consultant-senior-consultant-data-ai-strategy-governance-london-352819,knowledge graphs; machine learning
+product-frontend-engineer-zurich-295369,
+vo2-force-business-analyst-senior-salesforce-financial-services-cloud-paris-france-470058,salesforce; salesforce financial services cloud
+vo2-force-consultant-crm-salesforce-marketing-cloud-data-paris-france-241615,salesforce; salesforce marketing cloud; journey builder; automation studio; data extensions; salesforce data cloud; sql; ampscript; html; css
+senior-data-engineer-munich-325532,python; scala; java; git; azure; aws; gcp; mysql; postgresql; databricks; snowflake; deltatable; iceberg; hudi; iac; ci/cd
+engineering-manager-fraud-prevention-amsterdam-238153,
+senior-decision-scientist-trust-safety-amsterdam-249952,sql; python; looker; tableau; power bi; a/b testing; regression analysis
+senior-business-analyst-data-process-transformation-bern-221671,sql; aws; pl/sql; jira; confluence
+analytics-engineer-amsterdam-343474,bigquery; stitch; dbt; omni; sql; git
+senior-site-reliability-engineer-platform-squad-paris-156058,kubernetes; eks; karpenter; keda; argo cd; kserve; datadog; vault; kms; iam; oidc; vanta; terraform; terramate; github; circleci; helm; renovate; pagertree; postgresql; aurora; elasticsearch; snowflake; airflow; python; node.js; bash; linux; docker; aws; rds; vpc; azure; azure openai; azure api management; gcp; aws bedrock; envoy gateway; ci/cd; gitops; iac
+junior-consultant-softwareentwicklung-java-spring-bonn-388821,java; spring; spring boot; rest api; kubernetes; git; intellij idea
+senior-analytics-engineer-finance-london-133482,netsuite; fivetran; snowflake; dbt; sql; python
+senior-frontend-developer-bonn-368911,angular; vue; react; mui; angular material; html; css; scss; javascript; typescript; bootstrap; redux; vuex; ngrx; rest api; graphql; jest; cypress; webpack; npm; yarn; node.js
+software-engineer-dynamics-toulouse-occitanie-477264,python; postgresql; or-tools; cp-sat; django; graphql; graphene; timescaledb; postgis; kubernetes; opentelemetry; prometheus; grafana
