@@ -49,3 +49,16 @@ How well do the extraction methods work? Measured on a hand-labelled sample, not
 - 30 postings, one source, one annotator, one run per setting. Numbers are indicative.
 - The sample has no internship posting and no posting that says German is not needed.
 - Prompt and vocabulary tuning used the same 30 postings, so a final number needs fresh postings.
+
+## Vocabulary extension
+
+Fifteen skills that the rules missed in at least two labelled postings were added, and the `rest api` pattern now also accepts a capitalised `REST`. A name qualified only if it is a real tool, language or framework and cannot be an everyday word. Names missed in a single posting were left out on purpose. The tech-role flag also accepts French and Dutch developer titles.
+
+| Rules | Precision | Recall | F1 |
+| --- | --- | --- | --- |
+| Before | 0.943 | 0.410 | 0.571 |
+| After | 0.957 | 0.545 | 0.695 |
+
+The names were chosen from the same 30 postings they are scored on, so the recall gain is optimistic and needs fresh labels to confirm.
+
+Known limits: a bare `Helm` is not matched because it is also the German word for helmet. `RAG`, `EKS` and `REST` count only when written in capitals. `Go` is not matched.
