@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: fct_jobs
+    description: One row per tech posting with a tech role family. Postings labelled other or without a role family are left out.
+    columns:
+      - name: slug
+        data_tests:
+          - unique
+          - not_null
+      - name: role_family
+        data_tests:
+          - not_null
+
+  - name: fct_job_skills
+    description: One row per posting and skill, after alias normalisation.
+    columns:
+      - name: slug
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_jobs')
+                field: slug
+      - name: skill
+        data_tests:
+          - not_null
+
+  - name: mart_skill_demand
+    description: Postings per skill, overall (role_family = all) and per role family, with the share of postings in that group.
+    columns:
+      - name: role_family
+        data_tests:
+          - not_null
+      - name: skill
+        data_tests:
+          - not_null

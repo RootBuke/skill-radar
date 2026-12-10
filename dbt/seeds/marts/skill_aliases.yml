@@ -1,0 +1,13 @@
+version: 2
+
+seeds:
+  - name: skill_aliases
+    description: Maps alternative spellings to one canonical skill name.
+    columns:
+      - name: alias
+        data_tests:
+          - unique
+          - not_null
+      - name: canonical_skill
+        data_tests:
+          - not_null
